@@ -157,11 +157,11 @@ test.describe('Build output regressions', () => {
     expect(html.length).toBeGreaterThan(100000);
   });
 
-  test('feedback and member pages are noindex', async ({ page }) => {
-    for (const path of ['/feedback']) {
+  test('feedback, soundboard and member pages are indexable', async ({ page }) => {
+    for (const path of ['/feedback', '/soundboard']) {
       await page.goto(path);
       const robots = page.locator('meta[name=robots]');
-      await expect(robots).toHaveAttribute('content', /noindex/);
+      await expect(robots).not.toHaveAttribute('content', /noindex/);
     }
   });
 

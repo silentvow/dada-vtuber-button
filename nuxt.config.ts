@@ -192,10 +192,7 @@ export default defineNuxtConfig({
   },
 
   // 自動產生 sitemap.xml,含 i18n hreflang
-  sitemap: {
-    // soundboard 是給實況主的工具,robots noindex,sitemap 也不列
-    exclude: ['/member', '/feedback', '/soundboard', '/*/member', '/*/feedback', '/*/soundboard']
-  },
+  sitemap: {},
 
   gtag: {
     id: 'G-JHW2E0H1PQ',

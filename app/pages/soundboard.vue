@@ -324,8 +324,7 @@ onBeforeUnmount(() => {
 
 useSeoMeta({
   title: () => t('soundboard.title'),
-  description: () => t('soundboard.subtitle'),
-  robots: 'noindex, nofollow' // 實況主工具,sitemap 也已排除
+  description: () => t('soundboard.subtitle')
 });
 </script>
 
